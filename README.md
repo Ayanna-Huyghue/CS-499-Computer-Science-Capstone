@@ -51,6 +51,6 @@ Together, these artifacts demonstrate my growth throughout the program and my ab
 
 ### CS-340: Animal Shelter
 
-[View Artifact](https://github.com/Ayanna-Huyghue/CS-499-Computer-Science-Capstone/tree/main/CS-340-Animal-Shelter)
+[View Original and Enhanced Artifacts](https://github.com/Ayanna-Huyghue/CS-499-Computer-Science-Capstone/tree/main/CS-340-Animal-Shelter)
 
 [Download Enhancement Narrative](CS%20499%20Milestone%20Four%20Narrative.docx)
